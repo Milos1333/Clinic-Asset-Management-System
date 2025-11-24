@@ -1,0 +1,55 @@
+.statistika-pocetna {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  height: 100%;
+  justify-content: space-between;
+}
+
+.statistika-content {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.statistika-pocetna .ant-menu-overflow {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.statistika-podaci {
+  width: 80%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.statistika-podaci h2 {
+  font-size: 30px;
+  padding-bottom: 20px;
+  color: rgb(0, 47, 100);
+}
+
+.pie {
+  height: 70% !important;
+  width: 100%;
+  margin-left: 140px;
+}
+
+.pie-statusi {
+  margin-left: 320px;
+}
+
+.pie canvas {
+  cursor: pointer;
+}
+
+.nema-podataka-statistika {
+  font-size: 20px;
+}

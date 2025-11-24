@@ -1,0 +1,153 @@
+.modal-sredstvo .ant-modal-content {
+  padding-bottom: 30px;
+}
+
+.modal-sredstvo h4 {
+  padding-bottom: 10px;
+}
+
+.modal-sredstvo .ant-modal-title {
+  color: rgb(0, 0, 107);
+}
+
+.modal-sredstvo .ant-card {
+  margin-top: 20px;
+  border-radius: 0;
+}
+
+.modal-sredstvo .ant-radio-group {
+  display: flex;
+}
+
+.modal-sredstvo .ant-select {
+  height: 25px;
+  width: 180px !important;
+}
+
+.potvrdi-akciju-btn {
+  height: 20px;
+  margin-top: 20px !important;
+  padding: 10px 30px;
+}
+
+.modal-sredstvo button span {
+  font-size: 12px !important;
+}
+
+.kolicina-povecavanje-smanjivanje {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.kolicina-povecavanje-smanjivanje button {
+  margin: 0 !important;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+}
+
+.kolicina-povecavanje-smanjivanje input {
+  height: 10px;
+  width: 50px !important;
+  padding: 0 !important;
+  padding-left: 10px !important;
+}
+
+.kolicina-povecavanje-smanjivanje .ant-input-number {
+  margin: 0 !important;
+}
+
+.kolicina-povecavanje-smanjivanje .ant-input-number-input {
+  height: 100%;
+}
+
+.modal-sredstvo .ant-select-selection-placeholder,
+.modal-sredstvo .ant-select-selection-item {
+  font-size: 12px !important;
+}
+
+.modal-sredstvo .ant-col button {
+  font-size: 10px !important;
+}
+
+.akcije-nad-sredstvom > .ant-row {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.modal-sredstvo .ant-card-body {
+  height: 300px;
+  overflow-y: scroll;
+  padding: 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+.modal-sredstvo button {
+  font-size: 10px !important;
+}
+
+.modal-sredstvo .ant-radio-button-wrapper {
+  padding: 0;
+  width: 80px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-sredstvo .ant-radio-group span {
+  font-size: 11px !important;
+  padding: 0px;
+}
+
+.istorija-sredstva {
+  margin-top: 30px;
+}
+
+.istorija-sredstva .ant-list-item {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.107) !important;
+}
+
+.istorija-sredstva .ant-list-item {
+  padding: 10px !important;
+}
+
+.istorija-sredstva .ant-list-item-meta-content {
+  background-color: rgba(255, 255, 255, 0);
+}
+
+.istorija-sredstva .ant-list-item-meta-title {
+  padding: 0;
+  font-size: 13px !important;
+}
+
+.istorija-sredstva .ant-list-item-meta-description {
+  font-size: 11px !important;
+  padding-top: 3px;
+  color: black !important;
+}
+
+.max-količina-sredstva {
+  width: 40px !important;
+  margin-left: 20px !important;
+}
+
+.print-button {
+  width: 25px;
+  height: 25px;
+  padding: 10px;
+  margin-bottom: 10px;
+  margin-right: 10px;
+  border: none;
+  background-color: #1880ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s;
+}
+
+.print-button:hover {
+  background-color: #61b8ff;
+}

@@ -1,0 +1,63 @@
+.osnovna-sredstva {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}
+
+.container-osnovna-sredstva {
+  width: 100%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: 92% !important;
+}
+
+.ant-table-wrapper {
+  width: 100%;
+}
+
+.ant-table-container {
+  font-size: 11px;
+}
+
+.container-osnovna-sredstva .ant-spin-container {
+  min-height: 81.3vh !important;
+}
+
+.container-osnovna-sredstva .ant-table-tbody > tr > td {
+  cursor: pointer;
+}
+
+._container_fcdu8_19 {
+  max-width: 100% !important;
+}
+
+.osnovna-sredstva-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.osnovna-sredstva-buttons .excel-button {
+  background-color: #176e55ff;
+  border-color: #1d6f42;
+  font-weight: 500;
+  font-size: 12px !important;
+}
+
+.osnovna-sredstva-buttons .excel-button:hover {
+  background-color: rgb(19, 93, 72) !important;
+}
+
+.osnovna-sredstva-buttons .xml-button {
+  background-color: #f0f0f0;
+  border-color: #d9d9d9;
+  font-size: 12px !important;
+}
+
+.osnovna-sredstva-buttons .xml-button:hover {
+  color: rgb(0, 0, 0) !important;
+}

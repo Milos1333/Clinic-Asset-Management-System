@@ -1,0 +1,56 @@
+.filter-dropdown {
+  padding: 8px;
+  max-height: 250px;
+  overflow-y: auto;
+  min-width: 150px;
+}
+
+.filter-reset-btn {
+  width: 100%;
+  display: flex;
+  gap: 7px;
+  margin-bottom: 7px;
+  height: 20px;
+  padding: 10px 0px;
+  justify-content: start;
+  font-size: 13px;
+}
+
+.filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.filter-option {
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 11px;
+  background-color: #f5f5f5;
+  transition: all 0.2s;
+}
+
+.filter-option:hover {
+  background-color: #e6f7ff;
+}
+
+.filter-option.active {
+  background-color: #dff4ffff;
+}
+
+.filter-input {
+  width: 200px;
+  border-radius: 6px;
+  font-size: 11px;
+}
+
+.filter-icon {
+  color: #aaa;
+  font-weight: normal;
+}
+
+.filter-icon.active {
+  color: #1890ff;
+  font-weight: bold;
+}

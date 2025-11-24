@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  font-family: "Inter", sans-serif;
+}
+
+.ant-message-custom-content {
+  font-size: 11px;
+}
+
+.ant-table-thead > tr > th {
+  background-color: rgb(237, 246, 255) !important;
+}
+
+.ant-pagination {
+  margin: 0 !important;
+}

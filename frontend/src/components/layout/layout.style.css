@@ -1,0 +1,44 @@
+.header-icon-sidebar {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.header-layout {
+  padding: 0;
+  background: var(--color-bg-container);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-layout span {
+  padding: 0 10px;
+  color: rgb(0, 3, 65);
+  font-weight: bolder;
+}
+
+.nazad-na-početnu {
+  position: absolute;
+  width: 100%;
+  padding: 15px 0;
+  display: flex;
+  justify-content: center;
+  bottom: 0;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.nazad-na-početnu:hover {
+  background-color: rgb(255, 0, 0);
+}
+
+.ant-layout-sider-trigger {
+  display: none;
+}

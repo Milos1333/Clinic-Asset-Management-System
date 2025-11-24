@@ -1,0 +1,49 @@
+.ant-modal-title {
+  padding-bottom: 13px;
+}
+
+.ant-modal-close {
+  margin: 0 !important;
+  top: 20px !important;
+}
+
+.ant-form-item-explain-error {
+  font-size: 12px;
+  padding-bottom: 5px;
+}
+
+.ant-modal-content button {
+  margin-top: 20px;
+}
+
+.ant-modal-body label {
+  font-size: 13px !important;
+}
+
+.ant-modal-body input,
+.ant-modal-body span {
+  font-size: 13px !important;
+}
+
+.kreianje-zahtjeva-modal .ant-form-item {
+  margin-bottom: 0 !important;
+  height: 80px;
+}
+
+.kreianje-zahtjeva-modal .ant-form-item:nth-child(6) {
+  margin: 50px 0;
+}
+
+.kreianje-zahtjeva-modal .ant-form-item:last-child {
+  height: 60px;
+}
+
+.max-količina {
+  width: 22px !important;
+  height: 20px !important;
+  margin: 0 !important;
+}
+
+.max-količina span {
+  font-size: 10px !important;
+}

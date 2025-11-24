@@ -1,0 +1,28 @@
+.ant-dropdown-menu {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.ant-dropdown-menu-item {
+  padding: 0 !important;
+  font-size: 12px !important;
+}
+
+.klinika-item {
+  padding: 6px 0px;
+}
+
+.klinika-item p {
+  padding-left: 10px;
+}
+
+.klinika-item.active {
+  background-color: #e6f4ff;
+  color: #1677ff;
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.klinika-item:hover {
+  background-color: #f0f5ff;
+}

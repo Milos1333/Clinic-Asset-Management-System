@@ -1,0 +1,62 @@
+.detalji-zahtjev-opis {
+  max-height: 100px;
+  height: 100%;
+  overflow-y: scroll;
+}
+
+.rename-zahtjev {
+  padding: 10px !important;
+  height: 20px;
+  width: 20px;
+  margin: 0 !important;
+}
+
+.kolona-edit-zahtjev {
+  height: 100%;
+  overflow-y: scroll;
+  max-height: 80px;
+}
+
+.zahtjev-modal-detalji .ant-descriptions-item-label {
+  width: 150px !important;
+  height: 30px;
+}
+
+.zahtjev-modal-detalji input {
+  padding: 0 10px;
+  border: none;
+  box-shadow: 0 1px 3px rgba(0, 38, 255, 0.235);
+}
+
+.zahtjev-modal-detalji input:focus {
+  box-shadow: 0 1px 3px rgba(0, 38, 255, 0.235);
+}
+
+.btn-zatvori {
+  border: none !important;
+}
+
+.uredi-btn {
+  position: absolute;
+  left: 20px;
+  background-color: transparent;
+  color: rgb(0, 55, 238);
+  padding: 6px 15px;
+  font-size: 14px;
+  width: 80px;
+  border: none !important;
+}
+
+.footer-zahtjev-modal .uredi-btn:hover {
+  color: rgb(0, 37, 106);
+}
+
+.error-edit {
+  padding-left: 10px;
+  font-size: 11px;
+  margin-top: 5px;
+  color: grey;
+  position: absolute;
+  top: 49%;
+  right: 50px;
+}

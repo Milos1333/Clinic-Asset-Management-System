@@ -1,0 +1,96 @@
+.izvještaj-container {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  text-align: left;
+  border-radius: 8px;
+  padding: 0 10px;
+}
+
+.izvještaj-header {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.izvještaj-logo {
+  width: 50px;
+  margin-bottom: 5px;
+}
+
+.izvještaj-title {
+  font-size: 20px !important;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.izvještaj-sredstvo-naziv {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+.izvještaj-section {
+  margin-bottom: 20px;
+}
+
+.izvještaj-container:nth-child(1) {
+  padding-bottom: 20px;
+}
+
+.izvještaj-section h3 {
+  font-weight: 600;
+  font-size: 15px;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 10px;
+  color: #1890ff;
+}
+
+.izvještaj-section p {
+  margin: 6px 0;
+  font-size: 13px;
+}
+
+.izvještaj-section p strong {
+  width: 150px;
+  display: inline-block;
+  color: #333;
+}
+
+.izvještaj-footer {
+  display: none;
+  text-align: center;
+  margin-top: 130px;
+  font-size: 14px;
+}
+
+.izvještaj-footer p {
+  margin-bottom: 5px;
+}
+
+@media print {
+  .izvještaj-container {
+    margin: 0 auto;
+    width: 800px;
+    padding: 20px 40px;
+  }
+
+  .izvještaj-header {
+    padding-bottom: 50px;
+  }
+
+  .izvještaj-header img {
+    width: 80px;
+  }
+
+  .izvještaj-footer {
+    display: block;
+  }
+
+  .izvještaj-section h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .izvještaj-section p {
+    font-size: 15px;
+  }
+}
